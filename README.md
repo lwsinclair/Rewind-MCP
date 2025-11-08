@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/khalilbalaree-rewind-mcp-badge.png)](https://mseep.ai/app/khalilbalaree-rewind-mcp)
+
 # 🔄 Rewind MCP
 
 Smart and lightweight checkpointing mcp server for Claude Code CLI.
